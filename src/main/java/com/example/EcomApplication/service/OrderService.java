@@ -1,0 +1,10 @@
+package com.example.EcomApplication.service;
+
+import com.example.EcomApplication.entity.OrderResponse;
+
+import java.util.Optional;
+
+public interface OrderService {
+
+    Optional<OrderResponse> createOrder(Long id);
+}
